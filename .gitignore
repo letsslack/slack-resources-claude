@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Slack CLI
+.slack/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# App-specific
+apps/*/node_modules/
+apps/*/.slack/
+apps/*/*.log
+apps/*/.env
+
+# Lock files (optional - you can include these if you want)
+uv.lock
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
